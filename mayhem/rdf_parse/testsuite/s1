@@ -1,0 +1,2 @@
+_:a <name> "Alice" .
+_:a <friend> _:b .

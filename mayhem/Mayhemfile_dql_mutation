@@ -1,0 +1,9 @@
+project: savantenvs/dgraph
+target: dql_mutation
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dql_mutation/testsuite
+cmds:
+  - cmd: /mayhem/build/dql_mutation
+    libfuzzer: true
+    timeout: 10

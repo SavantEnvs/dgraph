@@ -1,0 +1,2 @@
+<0x1> <name> "Bob"@en <0x2> .
+<0x1> <age> "25"^^<xs:int> .

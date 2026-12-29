@@ -1,0 +1,6 @@
+type T @withSubscription {
+  id: ID!
+  n: Int64 @search
+  f: Float
+  v: [Float!] @embedding @search(by: ["hnsw(metric: euclidean)"])
+}

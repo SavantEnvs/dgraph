@@ -1,0 +1,7 @@
+type Person {
+ name
+ age
+ friend
+}
+loc: geo @index(geo) .
+emb: float32vector @index(hnsw(metric:"euclidean")) .

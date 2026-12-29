@@ -1,0 +1,1 @@
+{"query":"mutation { addReview(input: [{stars: 5, comment: \"good\", episode: JEDI}]) { review { id stars } numUids } }"}

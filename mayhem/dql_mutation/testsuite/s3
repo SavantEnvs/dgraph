@@ -1,0 +1,10 @@
+upsert {
+ query {
+  v as var(func: eq(name, "A"))
+ }
+ mutation @if(gt(len(v), 0)) {
+  set {
+   uid(v) <age> "3" .
+  }
+ }
+}

@@ -1,0 +1,3 @@
+email: string @index(hash) @upsert .
+bio: string @index(fulltext, trigram) .
+dob: datetime @index(year) .

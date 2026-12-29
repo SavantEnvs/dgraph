@@ -1,0 +1,1 @@
+{"query":"{ __schema { types { name kind } } }","extensions":{"PersistedQuery":{"Sha256Hash":"ab"}}}

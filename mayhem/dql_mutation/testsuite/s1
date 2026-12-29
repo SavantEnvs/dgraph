@@ -1,0 +1,5 @@
+{
+ set {
+  _:a <name> "Alice" .
+ }
+}

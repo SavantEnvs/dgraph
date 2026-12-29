@@ -1,0 +1,8 @@
+type Post @auth(query: {rule: "{$USER: {eq: \"a\"}}"}) {
+  id: ID!
+  text: String @search(by: [fulltext])
+  loc: Point
+  dob: DateTime @search(by: [year])
+}
+interface I { id: ID! }
+enum E { A B }

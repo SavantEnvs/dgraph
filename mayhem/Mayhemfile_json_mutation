@@ -1,0 +1,9 @@
+project: savantenvs/dgraph
+target: json_mutation
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/json_mutation/testsuite
+cmds:
+  - cmd: /mayhem/build/json_mutation
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,3 @@
+name: string @index(exact, term) @lang .
+age: int @index(int) .
+friend: [uid] @reverse @count .

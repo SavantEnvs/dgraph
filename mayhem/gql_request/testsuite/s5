@@ -1,0 +1,1 @@
+{"query":"query { getHuman(id: \"0x1\") @cascade { name } aggregateReview { count starsAvg } __typename }"}

@@ -1,0 +1,1 @@
+{"query":"query { queryCharacter { ...f ... on Human { totalCredits starships { name } } ... on Droid { primaryFunction } } } fragment f on Character { id name }"}
